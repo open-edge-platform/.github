@@ -14,7 +14,7 @@ Open Edge Platform is an open-source platform for building highly optimized and 
 
 ## Not sure where to begin?
 
-Try [**agent skills**](https://github.com/open-edge-platform/skills), explore [**the documentation**](https://docs.openedgeplatform.intel.com/2026.2/index.html) or ask [**chatbot**](https://docs.openedgeplatform.intel.com/2026.2/index.html?chat=) a question to build solutions with Open Edge Platform.
+Try [**agent skills**](https://github.com/open-edge-platform/skills), explore [**the documentation**](https://docs.openedgeplatform.intel.com/) or ask [**chatbot**](https://docs.openedgeplatform.intel.com/2026.3/index.html?chat=) a question to build solutions with Open Edge Platform.
 
 
 ## Edge AI Suites
@@ -69,7 +69,7 @@ Use performance-optimized [Edge workloads and benchmarks](https://github.com/ope
 
 ## Documentation
 
-Check the [documentation](https://docs.openedgeplatform.intel.com) to find getting started and installation guides, architecture and configuration instructions, system requirements and release notes, or uses the [documentation AI assistant](https://docs.openedgeplatform.intel.com/2026.2/index.html?chat=) to ask questions about Open Edge Platform.
+Check the [documentation](https://docs.openedgeplatform.intel.com) to find getting started and installation guides, architecture and configuration instructions, system requirements and release notes, or uses the [documentation AI assistant](https://docs.openedgeplatform.intel.com/2026.3/index.html?chat=) to ask questions about Open Edge Platform.
 
 
 ## Contributing
